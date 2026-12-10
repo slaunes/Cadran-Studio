@@ -8,7 +8,7 @@ Il faut macOS 14 ou ultérieur et les outils de développement d’Apple avec le
 
 ## Modèles et tests
 
-Les modèles intégrés Sprint, Orbite, Dune et Polaire sont disponibles à la compilation. Les modèles graphiques TAG Heuer et Omega Speedmaster sont facultatifs. Si vous avez déjà ces fichiers `.cadran`, placez-les dans `Presets/` sous leurs noms d’origine avant de compiler. L’application affiche les modèles facultatifs qu’elle peut charger.
+Les modèles intégrés Sprint, Orbite, Dune et Polaire sont disponibles à la compilation. Si vous avez déjà ces fichiers `.cadran`, placez-les dans `Presets/` sous leurs noms d’origine avant de compiler. L’application affiche les modèles facultatifs qu’elle peut charger.
 
 La suite complète `./Tests/run.sh` utilise ces deux modèles comme données de test. Elle exécute aussi un test simulé du transfert Bluetooth.
 
