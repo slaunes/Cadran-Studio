@@ -2,6 +2,8 @@
 
 Cadran Studio 0.5.11 est un éditeur macOS de cadrans pour la Redmi Watch 6. Composez un cadran par calques, prévisualisez les modes actif et veille, puis exportez le résultat au format `.face` ou envoyez-le par Bluetooth à une montre compatible.
 
+![Éditeur de Cadran Studio avec le modèle Sprint et les réglages d’apparence](docs/screenshot.webp)
+
 ## Compiler sur Mac
 
 Il faut macOS 14 ou ultérieur et les outils de développement d’Apple avec le SDK macOS. Depuis la racine du dépôt, lancez `./build.sh`. Le script compile et signe localement `Cadran Studio.app`, qu’il place dans le dossier parent du dépôt.
