@@ -1,0 +1,19 @@
+Cadran Studio — 9 décembre 2026
+
+Les composants Bluetooth de cette version sont une adaptation en Swift du
+protocole Xiaomi étudié dans les projets suivants, sous licence GNU AGPL v3.
+
+• Watchface Installer, calinhoria et contributeurs
+  https://github.com/calinhoria/watchface-installer
+
+• Gadgetbridge, contributeurs de Gadgetbridge
+  https://codeberg.org/Freeyourgadget/Gadgetbridge
+
+• AstroBox NG, AstralSight Studios et contributeurs, référence pour le transport BLE
+  https://github.com/AstralSightStudios/AstroBox-NG-Module-Bluetooth
+  https://github.com/AstralSightStudios/AstroBox-NG-Module-Core
+
+Cette version utilise CoreBluetooth et RFCOMM sur macOS. Elle comprend une
+interface SwiftUI et vérifie le résultat du transfert de cadrans. La licence
+GNU Affero General Public License version 3 s’applique
+à la distribution combinée. Son texte complet figure dans COPYING.
